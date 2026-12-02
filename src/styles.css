@@ -3801,7 +3801,7 @@ a:hover { color: var(--accent); }
 
 @media (max-width: 900px) {
   .booking-page__layout { grid-template-columns: 1fr; }
-  .booking-page__calendar .calendly-inline-widget { height: 580px !important; }
+  .booking-page__calendar .booking-calendly { height: 580px !important; }
 }
 
 /* =============================================

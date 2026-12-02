@@ -1,18 +1,42 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 
 const CALENDLY_URL = 'https://calendly.com/theopalgems-sales/30min';
 
 export default function BookingPage() {
+  const calendarRef = useRef(null);
+
   useEffect(() => {
-    // Load Calendly widget script if not already loaded
-    if (!document.getElementById('calendly-script')) {
-      const script = document.createElement('script');
-      script.id = 'calendly-script';
-      script.src = 'https://assets.calendly.com/assets/external/widget.js';
-      script.async = true;
-      document.head.appendChild(script);
+    // Draw the Calendly calendar ourselves. Relying on widget.js's own scan
+    // of `.calendly-inline-widget` broke once /book was prerendered: the
+    // prebuilt HTML already carries the script tag and a build-time iframe,
+    // React wipes that iframe on hydration, and the script never rescans,
+    // so the box stayed blank. initInlineWidget redraws it every time.
+    // At build time (scripts/prerender.mjs, user agent "OpalPrerender") draw
+    // nothing, so no Calendly script or iframe gets baked into the static HTML.
+    if (typeof navigator !== 'undefined' && /OpalPrerender/.test(navigator.userAgent)) {
+      window.scrollTo(0, 0);
+      return undefined;
+    }
+    const draw = () => {
+      const el = calendarRef.current;
+      if (!el || !window.Calendly) return;
+      el.innerHTML = '';
+      window.Calendly.initInlineWidget({ url: CALENDLY_URL, parentElement: el });
+    };
+    let script = document.getElementById('calendly-script');
+    if (window.Calendly) {
+      draw();
+    } else {
+      if (!script) {
+        script = document.createElement('script');
+        script.id = 'calendly-script';
+        script.src = 'https://assets.calendly.com/assets/external/widget.js';
+        script.async = true;
+        document.head.appendChild(script);
+      }
+      script.addEventListener('load', draw);
     }
     // Load Calendly CSS if not already loaded
     if (!document.getElementById('calendly-css')) {
@@ -23,6 +47,7 @@ export default function BookingPage() {
       document.head.appendChild(link);
     }
     window.scrollTo(0, 0);
+    return () => { if (script) script.removeEventListener('load', draw); };
   }, []);
 
   return (
@@ -86,9 +111,12 @@ export default function BookingPage() {
 
             {/* Right: Calendly embed */}
             <div className="booking-page__calendar">
+              {/* No `calendly-inline-widget` class / data-url: that would make
+                  widget.js auto-draw at build time and bake an iframe into the
+                  prerendered HTML. The effect above draws it in the browser. */}
               <div
-                className="calendly-inline-widget"
-                data-url={CALENDLY_URL}
+                ref={calendarRef}
+                className="booking-calendly"
                 style={{ minWidth: '320px', height: '700px' }}
               />
             </div>
