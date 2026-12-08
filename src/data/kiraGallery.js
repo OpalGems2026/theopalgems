@@ -8,6 +8,15 @@ export const kiraGallery = {
   // then the piece's own photo on the display bust, kept last so the real item is still shown.
   "114079": ["/assets/kira-gallery/114079_kira_1.jpg", "/assets/kira-gallery/114079_kira_2.jpg", "/assets/kira-gallery/114079_kira_3.jpg", "/assets/kira-gallery/114079_kira_4.jpg", "/assets/inventory/114079.jpg"], // = KJ01253P.MQ-2-21
   "114141": ["/assets/kira-gallery/114141_kira_1.jpg", "/assets/kira-gallery/114141_kira_2.jpg", "/assets/kira-gallery/114141_kira_3.jpg", "/assets/kira-gallery/114141_kira_4.jpg", "/assets/inventory/114141.jpg"], // = KJ00054E.RD-2-21
+  // Matched by Andrew in the Kira matcher (2026-12-08): Kira studio photos first, our bust photo last.
+  "143498": ["/assets/kira-gallery/143498_kira_1.jpg", "/assets/kira-gallery/143498_kira_2.jpg", "/assets/kira-gallery/143498_kira_3.jpg", "/assets/kira-gallery/143498_kira_4.jpg", "/assets/inventory/143498.jpg"], // = KJ01916H.PS-4-21
+  "205167": ["/assets/kira-gallery/205167_kira_1.jpg", "/assets/kira-gallery/205167_kira_2.jpg", "/assets/kira-gallery/205167_kira_3.jpg", "/assets/inventory/205167.jpg"], // = KJ01264H.EM-2.5-21
+  "210139": ["/assets/kira-gallery/210139_kira_1.jpg", "/assets/kira-gallery/210139_kira_2.jpg", "/assets/kira-gallery/210139_kira_3.jpg", "/assets/inventory/210139.jpg"], // = KJ01349B.RD-1-21
+  "274866": ["/assets/kira-gallery/274866_kira_1.jpg", "/assets/kira-gallery/274866_kira_2.jpg", "/assets/kira-gallery/274866_kira_3.jpg", "/assets/kira-gallery/274866_kira_4.jpg", "/assets/inventory/274866.jpg"], // = KJ01254P.OV-2-21
+  "276348": ["/assets/kira-gallery/276348_kira_1.jpg", "/assets/kira-gallery/276348_kira_2.jpg", "/assets/kira-gallery/276348_kira_3.jpg", "/assets/inventory/276348.jpg"], // = KJ01347B.RD-3.5-22 (Kira photographs it at 3.5 ct; ours is 2 ct)
+  "313682": ["/assets/kira-gallery/313682_kira_1.jpg", "/assets/kira-gallery/313682_kira_2.jpg", "/assets/kira-gallery/313682_kira_3.jpg", "/assets/kira-gallery/313682_kira_4.jpg", "/assets/kira-gallery/313682_kira_5.jpg", "/assets/inventory/313682.jpg"], // = KJ01383P.MX-2.5-22
+  "480724": ["/assets/kira-gallery/480724_kira_1.jpg", "/assets/kira-gallery/480724_kira_2.jpg", "/assets/kira-gallery/480724_kira_3.jpg", "/assets/kira-gallery/480724_kira_4.jpg", "/assets/inventory/480724.jpg"], // = KJ02312B.EM-15-21 (Kira photographs it at 15 ct; ours is 7 ct)
+  "517262": ["/assets/kira-gallery/517262_kira_1.jpg", "/assets/kira-gallery/517262_kira_2.jpg", "/assets/kira-gallery/517262_kira_3.jpg", "/assets/kira-gallery/517262_kira_4.jpg", "/assets/kira-gallery/517262_kira_5.jpg", "/assets/inventory/517262.jpg"], // = KJ01825R.OV-2-22
   "KJ00061P.MX-3-21": ["/assets/kira-gallery/KJ00061P_MX-3-21_1.jpg", "/assets/kira-gallery/KJ00061P_MX-3-21_2.jpg", "/assets/kira-gallery/KJ00061P_MX-3-21_3.jpg", "/assets/kira-gallery/KJ00061P_MX-3-21_4.jpg"],
   "KJ00066P.RD-1-21": ["/assets/kira-gallery/KJ00066P_RD-1-21_1.jpg", "/assets/kira-gallery/KJ00066P_RD-1-21_2.jpg", "/assets/kira-gallery/KJ00066P_RD-1-21_3.jpg", "/assets/kira-gallery/KJ00066P_RD-1-21_4.jpg"],
   "KJ00075N.CE-1-21": ["/assets/kira-gallery/KJ00075N_CE-1-21_1.jpg", "/assets/kira-gallery/KJ00075N_CE-1-21_2.jpg", "/assets/kira-gallery/KJ00075N_CE-1-21_3.jpg", "/assets/kira-gallery/KJ00075N_CE-1-21_4.jpg"],
@@ -86,3 +95,12 @@ export const kiraSpin = {
 // 1800px copies for zooming, loaded only when someone zooms in.
 export const zoomSrcFor = (src) =>
   src && src.startsWith('/assets/kira-gallery/') ? src.replace('/assets/kira-gallery/', '/assets/kira-gallery/zoom/') : null;
+
+/** Attach Kira's photos (and 360 video) to any catalogue item that has them —
+ *  used by the boutique pages, whose lists come from their own data files. */
+export function withKiraMedia(p) {
+  const extra = {};
+  if (kiraGallery[p.name]) extra.gallery = kiraGallery[p.name];
+  if (kiraSpin[p.name] && !p.spin) extra.spin = kiraSpin[p.name];
+  return Object.keys(extra).length ? { ...p, ...extra } : p;
+}

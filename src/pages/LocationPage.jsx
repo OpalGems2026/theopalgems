@@ -6,6 +6,7 @@ import { opalSolProducts } from '../data/opalSolProducts.js';
 import { jupiterProducts } from '../data/jupiterProducts.js';
 import { opalGrandProducts } from '../data/opalGrandProducts.js';
 import { groupRoundStuds } from '../data/groupStuds.js';
+import { withKiraMedia } from '../data/kiraGallery.js';
 import { ProductCard, ProductModal } from '../components/ProductModal';
 import SEO from '../components/SEO';
 import { getPublicLocations } from '../lib/publicData';
@@ -131,7 +132,7 @@ export default function LocationPage() {
   // busts). Others fall back to the shared catalog.
   const REAL_STOCK = { 'opal-sol': opalSolProducts, 'jupiter-beach': jupiterProducts, 'opal-grand': opalGrandProducts };
   // Each boutique's own round studs merge into one card too (only the sizes it stocks).
-  const catalog = REAL_STOCK[locationId] ? groupRoundStuds(REAL_STOCK[locationId]) : kiraProducts;
+  const catalog = REAL_STOCK[locationId] ? groupRoundStuds(REAL_STOCK[locationId].map(withKiraMedia)) : kiraProducts;
   // Real-stock boutiques show EVERY piece on the landing (not a 2-per-category
   // teaser); shared-catalog boutiques keep the featured set.
   const isRealStock = Boolean(REAL_STOCK[locationId]);
