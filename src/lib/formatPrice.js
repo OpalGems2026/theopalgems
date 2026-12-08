@@ -64,8 +64,9 @@ export function applyPriceControls(items, rangeKey, sortOrder) {
   const ranged = range.key === 'all'
     ? items
     : items.filter((p) => {
-        const v = priceValue(p.price);
-        return v != null && v >= range.min && v < range.max;
+        // A grouped product (e.g. the round studs) matches if ANY of its sizes does.
+        const values = Array.isArray(p.variants) ? p.variants.map((x) => priceValue(x.price)) : [priceValue(p.price)];
+        return values.some((v) => v != null && v >= range.min && v < range.max);
       });
   if (sortOrder !== 'price-asc' && sortOrder !== 'price-desc') return ranged;
   return [...ranged].sort((a, b) => {

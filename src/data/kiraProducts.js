@@ -1,4 +1,5 @@
 import { kiraGallery, kiraSpin } from './kiraGallery.js';
+import { groupRoundStuds } from './groupStuds.js';
 
 const rawKiraProducts = [
   {
@@ -1079,9 +1080,10 @@ const rawKiraProducts = [
 // `link` is deliberately left alone: the newsletter builder and older scripts
 // still read it (the black-background versions). Cards and the product modal
 // prefer `gallery` when present.
-export const kiraProducts = rawKiraProducts.map((p) => {
+// Round diamond studs are merged into one card with a size dropdown (groupStuds.js).
+export const kiraProducts = groupRoundStuds(rawKiraProducts.map((p) => {
   const extra = {};
   if (kiraGallery[p.name]) extra.gallery = kiraGallery[p.name];
   if (kiraSpin[p.name] && !p.spin) extra.spin = kiraSpin[p.name]; // never overwrite an existing spin
   return Object.keys(extra).length ? { ...p, ...extra } : p;
-});
+}));

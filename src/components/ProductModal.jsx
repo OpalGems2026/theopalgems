@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import SpinViewer from './SpinViewer';
 import { formatPrice } from '../lib/formatPrice';
 import { zoomSrcFor } from '../data/kiraGallery';
+import { variantLabel } from '../data/groupStuds';
 
 export const WHATSAPP_NUMBER = '+15612519560';
 
@@ -66,7 +67,14 @@ export function ProductCard({ product, onSelect }) {
           <h3 style={{ margin: 0, lineHeight: '1.3', fontSize: '13px' }}>{product.description || product.name}</h3>
         </div>
         {formatPrice(product.price) && (
-          <p className="inventory-card__price">{formatPrice(product.price)}</p>
+          <p className="inventory-card__price">
+            {product.priceMax && product.priceMax !== product.price
+              ? `${formatPrice(product.price)} – ${formatPrice(product.priceMax)}`
+              : formatPrice(product.price)}
+          </p>
+        )}
+        {Array.isArray(product.variants) && (
+          <p className="inventory-card__sizes">{product.variants.length} sizes available</p>
         )}
         <div style={{ marginTop: 'auto' }} onClick={(e) => e.stopPropagation()}>
           <Link to="/book" className="pill primary small">Book to View</Link>
@@ -85,7 +93,14 @@ export function ProductCard({ product, onSelect }) {
   );
 }
 
-export function ProductModal({ product, onClose }) {
+export function ProductModal({ product: base, onClose }) {
+  // Grouped products (the round studs) carry `variants`: one per size. The
+  // chosen size supplies photos, price and specs; the name stays the group's.
+  const [variantIdx, setVariantIdx] = useState(0);
+  const variants = Array.isArray(base?.variants) ? base.variants : null;
+  const product = variants
+    ? { ...base, ...variants[Math.min(variantIdx, variants.length - 1)], description: base.description, variants }
+    : base;
   const [zoomed, setZoomed] = useState(false);
   const [view, setView] = useState('photo'); // 'photo' | 'spin'
   const [shot, setShot] = useState(0);       // which gallery photo is showing
@@ -113,12 +128,15 @@ export function ProductModal({ product, onClose }) {
     return () => document.removeEventListener('keydown', handleKey);
   }, [onClose, count]);
 
-  // Always open on the first photo, unzoomed, for each product.
-  useEffect(() => { setView('photo'); setZoomed(false); setShot(0); }, [product]);
+  // A new product opens on its first (smallest) size.
+  useEffect(() => { setVariantIdx(0); }, [base]);
+  // Always open on the first photo, unzoomed, for each product and each size.
+  useEffect(() => { setView('photo'); setZoomed(false); setShot(0); }, [base, variantIdx]);
 
   if (!product) return null;
 
-  const waLink = buildWhatsAppLink(product.description || product.name);
+  const sizeText = variants ? ` (${product.ctw != null ? Number(product.ctw).toFixed(2) + ' ct' : 'ref ' + product.sku}, ref ${product.sku})` : '';
+  const waLink = buildWhatsAppLink((product.description || product.name) + sizeText);
   const showSpin = product.spin && view === 'spin';
 
   const onZoomMove = (e) => {
@@ -217,6 +235,20 @@ export function ProductModal({ product, onClose }) {
           <div className="product-modal__info">
             <p className="eyebrow">Our Collection</p>
             <h2>{product.description || product.name}</h2>
+            {variants && (
+              <div className="product-modal__variant">
+                <label htmlFor="variant-select" className="product-modal__spec-label">Size &amp; quality</label>
+                <select
+                  id="variant-select"
+                  value={variantIdx}
+                  onChange={(e) => setVariantIdx(Number(e.target.value))}
+                >
+                  {variants.map((v, i) => (
+                    <option key={v.sku} value={i}>{variantLabel(v, formatPrice)}</option>
+                  ))}
+                </select>
+              </div>
+            )}
             {formatPrice(product.price) && (
               <>
                 <p className="product-modal__price">{formatPrice(product.price)}</p>
@@ -228,7 +260,7 @@ export function ProductModal({ product, onClose }) {
               {product.ctw && (
                 <div className="product-modal__spec">
                   <span className="product-modal__spec-label">Total Carat Weight</span>
-                  <span className="product-modal__spec-value">{product.ctw} CTW</span>
+                  <span className="product-modal__spec-value">{variants ? Number(product.ctw).toFixed(2) : product.ctw} CTW</span>
                 </div>
               )}
               {product.gold && (
