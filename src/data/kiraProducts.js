@@ -8,7 +8,7 @@ const rawKiraProducts = [
     description: "Circle Multi Shape Pendant",
     category: "necklaces"
 ,
-    price: 2375,
+    price: 12600,
   },
   {
     name: "KJ00066P.RD-1-21",
@@ -16,7 +16,7 @@ const rawKiraProducts = [
     description: "Classic Solitaire Pendant",
     category: "necklaces"
 ,
-    price: 1400,
+    price: 6930,
   },
   {
     name: "KJ00075N.CE-1-21",
@@ -24,7 +24,7 @@ const rawKiraProducts = [
     description: "Cushion Pendant",
     category: "necklaces"
 ,
-    price: 1400,
+    price: 6510,
   },
   {
     name: "KJ00075N.CE-1-22",
@@ -33,7 +33,7 @@ const rawKiraProducts = [
     description: "Cushion Pendant",
     category: "necklaces"
 ,
-    price: 1400,
+    price: 6510,
   },
   {
     name: "KJ00075N.PS-1-21",
@@ -41,7 +41,7 @@ const rawKiraProducts = [
     description: "Pear Shape Pendant",
     category: "necklaces"
 ,
-    price: 2220,
+    price: 6458,
   },
   {
     name: "KJ00075N.PS-1-22",
@@ -50,7 +50,7 @@ const rawKiraProducts = [
     description: "Pear Shape Pendant",
     category: "necklaces"
 ,
-    price: 2220,
+    price: 6458,
   },
   {
     name: "KJ00075N.PS-2-21",
@@ -59,7 +59,7 @@ const rawKiraProducts = [
     description: "Pear Shape Pendant",
     category: "necklaces"
 ,
-    price: 2000,
+    price: 8138,
   },
   {
     name: "KJ00075N.PS-2-22",
@@ -68,7 +68,7 @@ const rawKiraProducts = [
     description: "Pear Shape Pendant",
     category: "necklaces"
 ,
-    price: 2000,
+    price: 8138,
   },
   {
     name: "KJ00075N.RD-1-21",
@@ -77,7 +77,7 @@ const rawKiraProducts = [
     description: "Classic Solitaire Pendant",
     category: "necklaces"
 ,
-    price: 1400,
+    price: 6090,
   },
   {
     name: "KJ00075N.RD-1-22",
@@ -86,7 +86,7 @@ const rawKiraProducts = [
     description: "Classic Solitaire Pendant",
     category: "necklaces"
 ,
-    price: 1400,
+    price: 6090,
   },
   {
     name: "KJ00087A.RD-5.5-21",
@@ -95,16 +95,7 @@ const rawKiraProducts = [
     description: "Tennis Bracelet",
     category: "bracelets"
 ,
-    price: 4350,
-  },
-  {
-    name: "KJ00223B.EM-7.5-21",
-    link: "/assets/kira-black/KJ00223B.EM-7.5-21.jpg",
-    gold: "White Gold",
-    description: "Emerald Tennis Bracelet",
-    category: "bracelets"
-,
-    price: 6000,
+    price: 23258,
   },
   {
     name: "KJ00223B.OV-7-21",
@@ -113,7 +104,7 @@ const rawKiraProducts = [
     description: "Oval Tennis Bracelet",
     category: "bracelets"
 ,
-    price: 4800,
+    price: 20842,
   },
   {
     name: "KJ00316B.RD-10-21",
@@ -122,7 +113,7 @@ const rawKiraProducts = [
     description: "Round Tennis Bracelet",
     category: "bracelets"
 ,
-    price: 6500,
+    price: 24045,
   },
   {
     name: "KJ00316B.RD-10-22",
@@ -131,7 +122,7 @@ const rawKiraProducts = [
     description: "Round Tennis Bracelet",
     category: "bracelets"
 ,
-    price: 6500,
+    price: 24045,
   },
   {
     name: "KJ00320B.EM-10-22",
@@ -140,7 +131,7 @@ const rawKiraProducts = [
     description: "Emerald Tennis Bracelet",
     category: "bracelets"
 ,
-    price: 6500,
+    price: 28140,
   },
   {
     name: "KJ00320B.EM-12-22",
@@ -149,7 +140,7 @@ const rawKiraProducts = [
     description: "Emerald Tennis Bracelet Large",
     category: "bracelets"
 ,
-    price: 9100,
+    price: 31290,
   },
   {
     name: "KJ00320B.RD-3-21",
@@ -158,7 +149,7 @@ const rawKiraProducts = [
     description: "Round Tennis Bracelet",
     category: "bracelets"
 ,
-    price: 3440,
+    price: 16065,
   },
   {
     name: "KJ00320B.RD-3-22",
@@ -167,7 +158,7 @@ const rawKiraProducts = [
     description: "Round Tennis Bracelet",
     category: "bracelets"
 ,
-    price: 3440,
+    price: 16065,
   },
   {
     name: "KJ00368B.PS-8-21",
@@ -176,7 +167,7 @@ const rawKiraProducts = [
     description: "Pear Shape Tennis Bracelet",
     category: "bracelets"
 ,
-    price: 5315,
+    price: 21578,
   },
   {
     name: "KJ00373B.MX-10.25-22",
@@ -185,16 +176,7 @@ const rawKiraProducts = [
     description: "Multi Shape Tennis Bracelet",
     category: "bracelets"
 ,
-    price: 6500,
-  },
-  {
-    name: "KJ00373B.MX-7.5-21",
-    link: "/assets/kira-black/KJ00373B.MX-7.5-21.jpg",
-    gold: "White Gold",
-    description: "Multi Shape Tennis Bracelet",
-    category: "bracelets"
-,
-    price: 6000,
+    price: 23415,
   },
   {
     name: "KJ00375B.RD-13-21",
@@ -203,16 +185,7 @@ const rawKiraProducts = [
     description: "Three Stone Diamond Bracelet",
     category: "bracelets"
 ,
-    price: 9100,
-  },
-  {
-    name: "KJ01348B.MX-4-22",
-    link: "/assets/kira-black/KJ01348B.MX-4-22.jpg",
-    gold: "Yellow Gold",
-    description: "Multi Shape Bracelet",
-    category: "bracelets"
-,
-    price: 3600,
+    price: 32550,
   },
   {
     name: "KJ01349B.RD-1-21",
@@ -221,7 +194,7 @@ const rawKiraProducts = [
     description: "Bolo Chain Diamond Bracelet",
     category: "bracelets"
 ,
-    price: 2200,
+    price: 8610,
   },
   {
     name: "KJ01349B.RD-1-22",
@@ -230,7 +203,7 @@ const rawKiraProducts = [
     description: "Bolo Chain Diamond Bracelet",
     category: "bracelets"
 ,
-    price: 2200,
+    price: 8610,
   },
   {
     name: "KJ01349B.RD-2-21",
@@ -239,7 +212,7 @@ const rawKiraProducts = [
     description: "Bolo Chain Diamond Bracelet",
     category: "bracelets"
 ,
-    price: 2775,
+    price: 10815,
   },
   {
     name: "KJ01349B.RD-2-22",
@@ -248,7 +221,7 @@ const rawKiraProducts = [
     description: "Bolo Chain Diamond Bracelet",
     category: "bracelets"
 ,
-    price: 2775,
+    price: 10815,
   },
   {
     name: "KJ01477B.MQ-2-21",
@@ -257,7 +230,7 @@ const rawKiraProducts = [
     description: "Marquise Bangle",
     category: "bracelets"
 ,
-    price: 3700,
+    price: 19898,
   },
   {
     name: "KJ01477B.MQ-2-22",
@@ -266,7 +239,7 @@ const rawKiraProducts = [
     description: "Marquise Bangle",
     category: "bracelets"
 ,
-    price: 3700,
+    price: 19898,
   },
   {
     name: "KJ01855B.EM-7-21",
@@ -275,7 +248,7 @@ const rawKiraProducts = [
     description: "Emerald Tennis Bracelet",
     category: "bracelets"
 ,
-    price: 6000,
+    price: 24728,
   },
   {
     name: "KJ01855B.RD-11-21",
@@ -284,7 +257,7 @@ const rawKiraProducts = [
     description: "Round Tennis Bracelet",
     category: "bracelets"
 ,
-    price: 6500,
+    price: 25358,
   },
   {
     name: "KJ01855B.RD-5-21",
@@ -293,16 +266,7 @@ const rawKiraProducts = [
     description: "Round Tennis Bracelet",
     category: "bracelets"
 ,
-    price: 4350,
-  },
-  {
-    name: "KJ01855B.RD-6-22",
-    link: "/assets/kira-black/KJ01855B.RD-6-22.jpg",
-    gold: "Yellow Gold",
-    description: "Round Tennis Bracelet",
-    category: "bracelets"
-,
-    price: 4800,
+    price: 16118,
   },
   {
     name: "KJ01990B.EM-5.25-21",
@@ -311,7 +275,7 @@ const rawKiraProducts = [
     description: "Emerald Tennis Bracelet",
     category: "bracelets"
 ,
-    price: 4800,
+    price: 17850,
   },
   {
     name: "KJ01990B.OV-4.5-21",
@@ -320,7 +284,7 @@ const rawKiraProducts = [
     description: "Oval Tennis Bracelet",
     category: "bracelets"
 ,
-    price: 4300,
+    price: 16748,
   },
   {
     name: "KJ01990B.OV-6-21",
@@ -329,7 +293,7 @@ const rawKiraProducts = [
     description: "Oval Tennis Bracelet",
     category: "bracelets"
 ,
-    price: 4800,
+    price: 18795,
   },
   {
     name: "KJ00101P.MQ-1.5-21",
@@ -338,7 +302,7 @@ const rawKiraProducts = [
     description: "Marquise Cross Pendant",
     category: "necklaces"
 ,
-    price: 1690,
+    price: 7718,
   },
   {
     name: "KJ00101P.MQ-1.5-22",
@@ -347,7 +311,7 @@ const rawKiraProducts = [
     description: "Marquise Cross Pendant",
     category: "necklaces"
 ,
-    price: 1690,
+    price: 7718,
   },
   {
     name: "KJ00136E3.RD-1-21",
@@ -355,7 +319,7 @@ const rawKiraProducts = [
     description: "Classic Studs",
     category: "earrings"
 ,
-    price: 600,
+    price: 3202,
   },
   {
     name: "KJ00151E.RD-1-21",
@@ -363,7 +327,7 @@ const rawKiraProducts = [
     description: "Halo Studs",
     category: "earrings"
 ,
-    price: 875,
+    price: 4095,
   },
   {
     name: "KJ00173H.RD-3-21",
@@ -372,7 +336,7 @@ const rawKiraProducts = [
     description: "Round Mini Hoops",
     category: "earrings"
 ,
-    price: 2625,
+    price: 13230,
   },
   {
     name: "KJ00175H.EM-4-21",
@@ -381,7 +345,7 @@ const rawKiraProducts = [
     description: "Emerald Hoops",
     category: "earrings"
 ,
-    price: 3375,
+    price: 14490,
   },
   {
     name: "KJ00176H.OV-4-21",
@@ -390,7 +354,7 @@ const rawKiraProducts = [
     description: "Oval Hoops",
     category: "earrings"
 ,
-    price: 3500,
+    price: 14542,
   },
   {
     name: "KJ00178H.MQ-4-21",
@@ -399,7 +363,7 @@ const rawKiraProducts = [
     description: "Marquise Hoops",
     category: "earrings"
 ,
-    price: 3375,
+    price: 14858,
   },
   {
     name: "KJ00180H.OV-3-22",
@@ -408,7 +372,7 @@ const rawKiraProducts = [
     description: "Three Stone Oval Hoops",
     category: "earrings"
 ,
-    price: 2850,
+    price: 11498,
   },
   {
     name: "KJ00197N.RD-10-21",
@@ -417,7 +381,7 @@ const rawKiraProducts = [
     description: "Graduated Tennis Necklace",
     category: "necklaces"
 ,
-    price: 8125,
+    price: 48668,
   },
   {
     name: "KJ00197N.RD-7-21",
@@ -426,7 +390,7 @@ const rawKiraProducts = [
     description: "Graduated Tennis Necklace",
     category: "necklaces"
 ,
-    price: 8700,
+    price: 46988,
   },
   {
     name: "KJ00197N.RD-7-22",
@@ -435,7 +399,7 @@ const rawKiraProducts = [
     description: "Graduated Tennis Necklace",
     category: "necklaces"
 ,
-    price: 8700,
+    price: 46988,
   },
   {
     name: "KJ00199H.RD-2-22",
@@ -444,7 +408,7 @@ const rawKiraProducts = [
     description: "Three Stone Round Hoops",
     category: "earrings"
 ,
-    price: 2000,
+    price: 8872,
   },
   {
     name: "KJ00200H.RD-3-22",
@@ -453,7 +417,7 @@ const rawKiraProducts = [
     description: "Classic Round Hoops",
     category: "earrings"
 ,
-    price: 2625,
+    price: 13178,
   },
   {
     name: "KJ00200H.RD-7-21",
@@ -462,7 +426,7 @@ const rawKiraProducts = [
     description: "Large Round Hoops",
     category: "earrings"
 ,
-    price: 6200,
+    price: 22942,
   },
   {
     name: "KJ00749R.RD-2-21",
@@ -471,7 +435,7 @@ const rawKiraProducts = [
     description: "Round Solitaire Ring",
     category: "rings"
 ,
-    price: 2035,
+    price: 9292,
   },
   {
     name: "KJ00755R.RD-1.5-22",
@@ -480,7 +444,7 @@ const rawKiraProducts = [
     description: "Round Solitaire Ring",
     category: "rings"
 ,
-    price: 2035,
+    price: 8925,
   },
   {
     name: "KJ00830R.RD-1.5-22",
@@ -488,7 +452,7 @@ const rawKiraProducts = [
     description: "Round Pave Engagement Ring",
     category: "rings"
 ,
-    price: 2035,
+    price: 9765,
   },
   {
     name: "KJ00998R.CE-2-21",
@@ -497,7 +461,7 @@ const rawKiraProducts = [
     description: "Cushion Halo Ring",
     category: "rings"
 ,
-    price: 2750,
+    price: 8452,
   },
   {
     name: "KJ01028R.RD-2-21",
@@ -505,7 +469,7 @@ const rawKiraProducts = [
     description: "Round Halo Engagement Ring",
     category: "rings"
 ,
-    price: 2035,
+    price: 6510,
   },
   {
     name: "KJ01032R.OV-2-22",
@@ -514,7 +478,7 @@ const rawKiraProducts = [
     description: "Oval Halo Ring",
     category: "rings"
 ,
-    price: 2750,
+    price: 9345,
   },
   {
     name: "KJ01064R.RD-MQ-3-21",
@@ -523,7 +487,7 @@ const rawKiraProducts = [
     description: "Round Marquise Three Stone Ring",
     category: "rings"
 ,
-    price: 2035,
+    price: 10605,
   },
   {
     name: "KJ01064R.RD-MQ-3-22",
@@ -532,7 +496,7 @@ const rawKiraProducts = [
     description: "Round Marquise Three Stone Ring",
     category: "rings"
 ,
-    price: 2035,
+    price: 10605,
   },
   {
     name: "KJ01068R.RD-1-21",
@@ -541,7 +505,7 @@ const rawKiraProducts = [
     description: "Round Half Band",
     category: "rings"
 ,
-    price: 1500,
+    price: 7402,
   },
   {
     name: "KJ01068R.RD-1-22F",
@@ -550,7 +514,7 @@ const rawKiraProducts = [
     description: "Round Half Band",
     category: "rings"
 ,
-    price: 1500,
+    price: 7402,
   },
   {
     name: "KJ01088R.OV-1-22",
@@ -559,16 +523,7 @@ const rawKiraProducts = [
     description: "Oval Solitaire Ring",
     category: "rings"
 ,
-    price: 1500,
-  },
-  {
-    name: "KJ01454R.PS-2-21",
-    link: "/assets/kira-black/KJ01454R.PS-2-21.jpg",
-    gold: "White Gold",
-    description: "Pear Shape Solitaire Ring",
-    category: "rings"
-,
-    price: 2750,
+    price: 6510,
   },
   // ── Opal Grand inventory (imported from spreadsheet) ──
   {
