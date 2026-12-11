@@ -41,7 +41,7 @@ const rawKiraProducts = [
     description: "Pear Shape Pendant",
     category: "necklaces"
 ,
-    price: 2220,
+    price: 1400,
   },
   {
     name: "KJ00075N.PS-1-22",
@@ -50,7 +50,7 @@ const rawKiraProducts = [
     description: "Pear Shape Pendant",
     category: "necklaces"
 ,
-    price: 2220,
+    price: 1125,
   },
   {
     name: "KJ00075N.PS-2-21",
@@ -167,7 +167,7 @@ const rawKiraProducts = [
     description: "Round Tennis Bracelet",
     category: "bracelets"
 ,
-    price: 3440,
+    price: 3600,
   },
   {
     name: "KJ00368B.PS-8-21",
@@ -203,7 +203,7 @@ const rawKiraProducts = [
     description: "Three Stone Diamond Bracelet",
     category: "bracelets"
 ,
-    price: 9100,
+    price: 8625,
   },
   {
     name: "KJ01348B.MX-4-22",
@@ -230,7 +230,7 @@ const rawKiraProducts = [
     description: "Bolo Chain Diamond Bracelet",
     category: "bracelets"
 ,
-    price: 2200,
+    price: 2700,
   },
   {
     name: "KJ01349B.RD-2-21",
@@ -257,7 +257,7 @@ const rawKiraProducts = [
     description: "Marquise Bangle",
     category: "bracelets"
 ,
-    price: 3700,
+    price: 5500,
   },
   {
     name: "KJ01477B.MQ-2-22",
@@ -347,7 +347,7 @@ const rawKiraProducts = [
     description: "Marquise Cross Pendant",
     category: "necklaces"
 ,
-    price: 1690,
+    price: 1900,
   },
   {
     name: "KJ00136E3.RD-1-21",
@@ -453,7 +453,7 @@ const rawKiraProducts = [
     description: "Classic Round Hoops",
     category: "earrings"
 ,
-    price: 2625,
+    price: 2652,
   },
   {
     name: "KJ00200H.RD-7-21",
@@ -462,7 +462,7 @@ const rawKiraProducts = [
     description: "Large Round Hoops",
     category: "earrings"
 ,
-    price: 6200,
+    price: 5500,
   },
   {
     name: "KJ00749R.RD-2-21",
@@ -471,7 +471,7 @@ const rawKiraProducts = [
     description: "Round Solitaire Ring",
     category: "rings"
 ,
-    price: 2035,
+    price: 2440,
   },
   {
     name: "KJ00755R.RD-1.5-22",
@@ -505,7 +505,7 @@ const rawKiraProducts = [
     description: "Round Halo Engagement Ring",
     category: "rings"
 ,
-    price: 2035,
+    price: 1470,
   },
   {
     name: "KJ01032R.OV-2-22",
@@ -514,7 +514,7 @@ const rawKiraProducts = [
     description: "Oval Halo Ring",
     category: "rings"
 ,
-    price: 2750,
+    price: 1750,
   },
   {
     name: "KJ01064R.RD-MQ-3-21",
@@ -523,7 +523,7 @@ const rawKiraProducts = [
     description: "Round Marquise Three Stone Ring",
     category: "rings"
 ,
-    price: 2035,
+    price: 2900,
   },
   {
     name: "KJ01064R.RD-MQ-3-22",
@@ -532,7 +532,7 @@ const rawKiraProducts = [
     description: "Round Marquise Three Stone Ring",
     category: "rings"
 ,
-    price: 2035,
+    price: 3100,
   },
   {
     name: "KJ01068R.RD-1-21",
